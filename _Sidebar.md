@@ -1,4 +1,4 @@
-- Definitions
+- [Definitions](https://github.com/cookjackc/go-cachecash/wiki/Definitions)
 
 - Global System Parameters
 
